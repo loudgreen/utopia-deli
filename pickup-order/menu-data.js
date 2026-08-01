@@ -494,6 +494,7 @@
       },
       */
 
+      /* TEMPORARILY REMOVED — Out of stock
       {
         id: "COOKIES_2",
         item_id: "COOKIES_2",
@@ -502,6 +503,7 @@
         desc: "2 fresh baked chocolate chip cookies.",
         photo: "../images/cookies_v2.jpg",
       },
+      */
 
       {
         id: "SIDE_SALAD",
